@@ -1,0 +1,9 @@
+log2025-1.rekor.sigstore.dev
+239001463
+BuDWrJfiWV5HH3MUDbiXOnqU+/MkKkM9aM8WfGvV2DU=
+
+— log2025-1.rekor.sigstore.dev zxGZFSYdd7Flz1UfALR7cev996CWyGk6YfoOXoqyZQv+N05Te91jCu0bg8jEHK1FJBg5D/RVx9RLFuQ0TBz5j7Ucsw4=
+— witness.navigli.sunlight.geomys.org o+AP4gAAAABrGBRQKZ2prL1Zv0UgWtJ0Dw608Z/0umYbyZkiJV3XqM54RjyFoCMulVdP6nAzgTNchLYRETfH4XPgPHwuVniZtjWpAg==
+— witness.stagemole.eu Z/euoAAAAABrGBRQmK/PRhI8xaGnCGFNmOpLZ+8FSRqW1uyjs1ORPh48csEQvjcBMugKQF4arQtE/rMfj+o+n/IqsBgJwOwQ6SX1CQ==
+— staging.witness.transparency.goog/ring-any-bells LhqNyQAAAABrGBRQ0/WzQGLZHFi1GkM3xWUYYL4yxK4ZAcgPAJyaY0URn5NP7Ta+Qdi6ur8nIWr/Hbd9LvzwpTbUuorzyzTknJ3sAQ==
+— krabbel.ct.ipng.ch SxDb2AAAAABrGBRQHx1WHXBqbQ8z1kAWUXEWJcBqP5xzrW3TocgNrUwsqbo9Aozah6RqgDDSqTl2OjMxEEtaJ5amiM7LZHRCBmeMCA==
